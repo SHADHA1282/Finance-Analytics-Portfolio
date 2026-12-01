@@ -1,0 +1,14 @@
+account_code,account_name,account_type
+1100,Bank,Asset
+1200,Trade Receivables,Asset
+1500,Fixed Assets,Asset
+2100,Trade Payables,Liability
+4000,Sales Revenue,Revenue
+5000,Cost of Sales,Expense
+6100,Office Expenses,Expense
+6200,Professional Fees,Expense
+6300,Travel and Entertainment,Expense
+6400,Marketing,Expense
+6500,Rent and Utilities,Expense
+6600,Salaries and Wages,Expense
+6700,IT and Software,Expense
